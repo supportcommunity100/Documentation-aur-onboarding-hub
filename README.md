@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, Welcome to Community Builder
 
-<!--
-**supportcommunity100/supportcommunity100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About & Mission
 
-Here are some ideas to get you started:
+Community Builder (`supportcommunity100`) is dedicated to fostering collaboration, open-source learning, and community-driven projects. Our mission is to bring developers, creators, and contributors together to build impactful tools, share knowledge, and grow together.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Our Repositories
+
+- **[community-builder](/supportcommunity100/community-builder)** — Core repository and foundational resources for the Community Builder initiative.
+- **[community-builder-important](/supportcommunity100/community-builder-important)** — Key announcements, guidelines, and important community documentation.
+- **[community-builder-works](/supportcommunity100/community-builder-works)** — Active projects, experiments, and collaborative builds from the community.
+- **[community-events](/supportcommunity100/community-events)** — Events, workshops, meetups, and community activities tracker for Community Builder.
+
+## How to Get Involved
+
+We would love to have you collaborate with us! Here is how you can get started:
+
+1. **Explore our repositories** above and check out open issues or discussions.
+2. **Join our events & workshops** listed in the [community-events](/supportcommunity100/community-events) repository.
+3. **Contribute** by opening an issue, proposing a new idea, or submitting a pull request.
